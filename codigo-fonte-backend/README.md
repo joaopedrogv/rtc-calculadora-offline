@@ -52,3 +52,5 @@ A opção `-XX:-UseBASE64Intrinsics` é um contorno temporário de segurança pa
 (corrupção de memória no decodificador Base64 do OpenJDK, em processadores x86-64 com AVX-512
 VBMI). Use-a em toda execução da API enquanto o JDK instalado não trouxer a correção; com um JDK
 corrigido, ela pode ser retirada.
+
+Este fonte gera o banco com vigências antecipadas para testes. O nome do arquivo é mantido por compatibilidade com a API.
